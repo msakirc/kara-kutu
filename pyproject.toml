@@ -7,7 +7,7 @@ name = "kara_kutu"
 version = "0.1.0"
 description = "Flight recorder for an agent system: audit trail, per-task traces, and experience recalled when a step recurs."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 authors = [{ name = "Sakir Cimen" }]
 keywords = ["ai-agents", "observability", "audit-log", "tracing", "agent-memory", "sqlite", "kutai"]
 classifiers = [
